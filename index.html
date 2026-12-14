@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17121f"><meta name="description" content="暧昧升温局：选真心话或大冒险，转动转盘，直接揭晓。">
+  <title>暧昧升温局 · 不如坦白</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2317121f'/%3E%3Ctext x='32' y='48' text-anchor='middle' font-size='48' fill='%23edabc8'%3E♥%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-type="truth">
+  <div class="ambient" aria-hidden="true"></div>
+  <header class="topbar"><a class="brand" href="./"><span class="brand-mark">✳</span>不如坦白<span class="brand-en">OPEN UP</span></a><span class="age-badge">18+ 成年人的心动游戏</span></header>
+  <main>
+    <div class="intro"><div class="eyebrow"><span></span> A LITTLE CLOSER, ONE SPIN AT A TIME</div><h1>暧昧<span>升温</span>局<span class="heading-heart" aria-hidden="true">♡</span></h1><p>选一个，转一下。让没说出口的，今晚有个答案。</p></div>
+    <div class="type-switch" role="group" aria-label="选择题目类型"><button id="select-truth" class="type-button selected" data-type="truth" aria-pressed="true"><span>♡</span> 真心话 <small>说点真的</small></button><button id="select-dare" class="type-button" data-type="dare" aria-pressed="false"><span>ϟ</span> 大冒险 <small>靠近一点</small></button></div>
+    <div class="play-layout">
+      <section class="wheel-section" aria-label="抽题转盘"><div class="wheel-decoration decoration-one" aria-hidden="true">✧</div><div class="wheel-decoration decoration-two" aria-hidden="true">♡</div><div class="wheel-wrap"><div class="wheel-rim"><svg id="wheel" viewBox="0 0 520 520" aria-hidden="true"></svg></div><div class="wheel-pointer" aria-hidden="true"></div><button id="spin-button" class="spin-button" aria-label="确认所有参与者均已成年，开始抽取真心话"><span id="spin-icon" aria-hidden="true">↗</span><strong id="spin-label">开始转动</strong><small id="spin-caption">均已成年，开始</small></button></div><div class="wheel-caption"><span class="caption-line"></span><span id="wheel-hint">点一下，把选择交给心跳</span><span class="caption-line"></span></div></section>
+      <section id="result-panel" class="result-panel" aria-labelledby="result-heading" aria-busy="false"><div class="result-top"><span id="result-kind">♡ 真心话 / TRUTH</span><span id="draw-count">等待第一转</span></div><div id="empty-state"><div class="empty-orbit" aria-hidden="true"><span>♡</span><i>✦</i></div><h2 id="empty-heading">有些真心，<br>差一个开场。</h2><p id="empty-description">点击转盘中间，<br>抽出今晚的第一个问题。</p><span class="empty-arrow" aria-hidden="true">↖</span></div><div id="question-state" hidden><div class="question-eyebrow" id="question-eyebrow">这一题，认真一点</div><h2 id="result-heading" tabindex="-1"></h2><p id="contact-note" hidden>这是一个邀请。先问对方是否愿意，任何一方都可以随时停止。</p><button id="timer-button" class="timer-button" hidden></button><button id="again-button" class="again-button">再转一次 <span>↗</span></button><p class="skip-hint">不想回答或完成？直接再转一次就好。</p></div><div class="result-bottom"><span>✧</span><span id="pool-note">真心话 · 不重复抽取，抽完再洗牌</span></div></section>
+    </div>
+    <div class="ground-note"><span>双人互动题默认加入 · 肢体接触须双方自愿</span><span id="age-note">首次点击开始，即确认所有参与者均已满 18 周岁。</span></div>
+    <p id="live-status" class="sr-only" role="status" aria-live="polite"></p>
+  </main>
+  <footer><span>不如坦白 <b>✳</b> 让心动有迹可循</span><span>LESS GUESSING. MORE FEELING.</span></footer>
+  <script src="questions.js"></script><script src="app.js"></script>
+</body>
+</html>
